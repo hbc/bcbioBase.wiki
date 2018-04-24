@@ -1,1 +1,1 @@
-Welcome to the bcbioBase wiki!
+http://bioinformatics.sph.harvard.edu/bcbioBase
